@@ -1,0 +1,51 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.card {
+    width: 25cqw;
+    display: flex;
+    flex-direction: column;
+    row-gap: 0.5cqw;
+    background-color: #ffffff33;
+    padding: 2cqw;
+    border: 0.2cqw solid #ffffffbd;
+    border-radius: 1cqw;
+}
+.card-title {
+    font-size: 2.5cqw;
+    color: #ffffff;
+    text-align: center;
+    line-height: 3cqw;
+    font-weight: 600;
+}
+a.card-mail {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.5cqw;
+    text-align: start;
+    line-height: 2cqw;
+}
+a.card-tel {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.5cqw;
+    text-align: start;
+    line-height: 2cqw;
+}
+h3.card-business-title {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.8cqw;
+    text-align: start;
+    line-height: 2cqw;
+    font-weight: 500;
+}
+a.card-business-mail,a.card-business-tel,p.card-role {
+    color: #fff;
+    text-decoration: none;
+    font-size: 1.5cqw;
+    text-align: start;
+    line-height: 2cqw;
+}

@@ -3,7 +3,7 @@ const Card = () => {
   return (
    <>
      <Navbar/>
-   </>
+       </>
   );
 }
 

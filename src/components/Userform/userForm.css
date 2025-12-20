@@ -7,3 +7,80 @@
 body {
     background-color: #111111d9;
 }
+.row {
+    background-color: #ffffff14;
+    padding: 1cqw 3cqw;
+    width: 100%;
+    
+}
+.main-container {
+    width: 100%;
+    background-color: #ffffff1f;
+    padding: 1cqw 3cqw;
+    border-radius: 0.8cqw;
+}
+.parent_div_cls {
+    width: 100%;
+}
+form {
+    width: 40cqw;
+    margin: 2cqw auto;
+    padding: 2cqw 5cqw;
+    border: 0.2cqw solid #ffffff73;
+    border-radius: 1.5cqw;
+}
+fieldset {
+    width: 100%;
+    display: grid;
+    row-gap: 1.2cqw;
+    border: none;
+}
+legend {
+    font-size: 2.5cqw;
+    font-weight: 600;
+    text-transform: uppercase;
+    line-height: 5cqw;
+    text-align: center;
+    color: #fff;
+}
+select.comman-form-cls , input.comman-form-cls {
+    width: 100%;
+    height: 3cqw;
+    background-color: #9d737314;
+    color: #fff;
+    font-size: 1.3cqw;
+    font-weight: 600;
+    border: 0.2cqw solid #ffffffa6;
+    border-radius: 0.5cqw;
+    padding: 1.5cqw 1cqw;
+}
+select.comman-form-cls{
+    padding: 5px 10px;
+}
+option{
+    color: #000;
+}
+h3,label {
+    font-size: 2cqw;
+    color: #fff;
+    font-weight: 600;
+    text-align: center;
+    line-height: 2cqw;
+}
+.btn {
+    display: flex;
+    column-gap: 2cqw;
+    justify-content: center;
+    align-items: center;
+    padding: 1cqw 3cqw;
+}
+button {
+    padding: 0.5cqw 2cqw;
+    font-size: 1.4cqw;
+    font-weight: 600;
+    color: #ffffffab;
+    background-color: #9d95951f;
+    border: 0.2cqw solid #ffffffbd;
+    border-radius: 0.5cqw;
+    cursor: pointer;
+}

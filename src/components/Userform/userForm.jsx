@@ -60,8 +60,9 @@ const Userform = () => {
                             <option value="Employee">Employee</option>
                             <option value="Other">Other</option>
                         </select>
-
-                        <button type='submit'>Submit</button> <button type='reset'>Clear</button>
+                        <div className="btn">
+                            <button type='submit'>Submit</button> <button type='reset'>Clear</button>
+                        </div>                        
                     </fieldset>
                 </form>
             </div>
